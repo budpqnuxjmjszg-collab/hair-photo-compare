@@ -326,6 +326,7 @@ SCREENS.patient=async({pid})=>{
  const p=await DB.get("patients",pid);if(!p||p.deleted)return h("div",{},topbar("Not found"));
  const vs=await visitsOf(pid);
  const sel=new Set(vs.map(v=>v.id));
+ const bulkIn=h("input",{type:"file",accept:"image/*",multiple:true,style:{display:"none"},onchange:e=>{const fs=[...e.target.files];e.target.value="";if(fs.length)startBulk(pid,fs)}});
  const vlist=h("div");
  for(const v of vs){
   const ps=await photosOfVisit(v.id);
@@ -336,7 +337,9 @@ SCREENS.patient=async({pid})=>{
  return h("div",{},
   topbar(p.name,h("button",{class:"icon",onclick:()=>editPatient(p),"aria-label":"Edit"},"\u270E")),
   h("div",{class:"card"},h("div",{class:"row"},p.chart?h("span",{class:"muted"},"Chart "+p.chart):null,p.consent?h("span",{class:"pill ok"},"Consent signed "+fmtDay(p.consent.date)):h("span",{class:"pill bad"},"No consent on file"),h("div",{class:"grow"}),h("button",{class:"btn alt sm",onclick:()=>nav("consent",{pid})},p.consent?"View consent":"Get consent"))),
-  h("div",{class:"row"},h("button",{class:"btn gold grow",onclick:()=>nav("newvisit",{pid})},"+ New visit"),h("button",{class:"btn grow",disabled:vs.length<2,onclick:()=>nav("compare",{pid})},"Compare")),
+  h("button",{class:"btn gold",style:{width:"100%",fontSize:"18px",minHeight:"56px"},onclick:()=>bulkIn.click()},"Add photos (pick many at once)"),bulkIn,
+  h("div",{class:"muted",style:{margin:"6px 0 10px"}},"Shoot in this order each visit: "+LOCS.map(l=>l.n).join(", ")+". The app puts each photo in its place."),
+  h("div",{class:"row"},h("button",{class:"btn alt grow",onclick:()=>nav("newvisit",{pid})},"New visit with camera"),h("button",{class:"btn grow",disabled:vs.length<2,onclick:()=>nav("compare",{pid})},"Compare")),
   h("h3",{style:{margin:"18px 0 4px"}},"Visits"),h("div",{class:"muted"},"Tick the visits to put in the PowerPoint."),
   h("div",{class:"list"},vlist),
   h("div",{class:"row",style:{marginTop:"10px"}},h("button",{class:"btn grow",disabled:!vs.length,onclick:async e=>{const ch=vs.filter(v=>sel.has(v.id));if(!ch.length)return toast("Tick at least one visit");e.target.disabled=true;e.target.textContent="Building\u2026";try{await buildDeck(p,ch)}catch(err){console.error(err);toast("PowerPoint failed: "+err.message,5000)}e.target.disabled=false;e.target.textContent="Make PowerPoint"}},"Make PowerPoint")))
@@ -373,6 +376,97 @@ SCREENS.visit=async({pid,vid})=>{
   h("div",{class:"muted",style:{margin:"6px 0"}},"Tap a spot to take or replace a photo. The faint picture on the camera is the last visit, to help you line up."),
   grid,
   h("div",{class:"row",style:{marginTop:"14px"}},h("button",{class:"btn grow",onclick:()=>nav("compare",{pid,b:vid})},"Compare with earlier"),h("button",{class:"btn red alt grow",onclick:async()=>{if(confirm("Delete this visit and its photos?")){await deleteVisit(v);history.back()}}},"Delete visit")))
+};
+
+/* ------ bulk add: many photos, app picks the date and the spot ------ */
+async function exifTime(file){
+ try{
+  if(!/jpe?g/i.test(file.type||file.name))return null;
+  const v=new DataView(await file.slice(0,262144).arrayBuffer());
+  if(v.getUint16(0)!==0xFFD8)return null;
+  let o=2;
+  while(o<v.byteLength-4){
+   const m=v.getUint16(o),len=v.getUint16(o+2);
+   if(m===0xFFE1){
+    if(v.getUint32(o+4)!==0x45786966)return null;
+    const t=o+10,le=v.getUint16(t)===0x4949,g16=p=>v.getUint16(p,le),g32=p=>v.getUint32(p,le);
+    const rd=p=>{const n=g16(p),out={};for(let i=0;i<n;i++){const e=p+2+i*12;out[g16(e)]={val:e+8}}return out};
+    const i0=rd(t+g32(t+4));let ie={};if(i0[0x8769])ie=rd(t+g32(i0[0x8769].val));
+    const dt=ie[0x9003]||ie[0x9004]||i0[0x0132];if(!dt)return null;
+    const off=t+g32(dt.val);let s="";for(let i=0;i<19;i++)s+=String.fromCharCode(v.getUint8(off+i));
+    const q=s.match(/(\d{4}):(\d\d):(\d\d) (\d\d):(\d\d):(\d\d)/);if(!q)return null;
+    return new Date(+q[1],+q[2]-1,+q[3],+q[4],+q[5],+q[6]).getTime()
+   }
+   if((m&0xFF00)!==0xFF00)break;o+=2+len
+  }
+ }catch{}
+ return null
+}
+const ymd=ms=>{const d=new Date(ms);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+let BULK=null;
+async function startBulk(pid,files){
+ const busy=h("div",{class:"toast"},"Reading "+files.length+" photos\u2026");document.body.append(busy);
+ try{
+  const items=[];
+  for(const f of files){const key=(await exifTime(f))||f.lastModified||Date.now();items.push({key,name:f.name,...await shrink(f,1600,null)})}
+  items.sort((a,b)=>a.key-b.key||(a.name<b.name?-1:1));
+  const byDay=new Map();for(const it of items){const d=ymd(it.key);if(!byDay.has(d))byDay.set(d,[]);byDay.get(d).push(it)}
+  const vs=await visitsOf(pid);const lastTx=vs.length?vs[vs.length-1].treatment||"":"";
+  const groups=[...byDay.entries()].map(([date,list])=>({date,treatment:lastTx,slots:LOCS.map((_,i)=>list[i]||null),tray:list.slice(LOCS.length)}));
+  BULK={pid,groups};nav("bulk",{pid})
+ }catch(e){console.error(e);toast("Could not read photos: "+e.message,5000)}
+ finally{busy.remove()}
+}
+SCREENS.bulk=async({pid})=>{
+ const p=await DB.get("patients",pid);
+ if(!BULK||BULK.pid!==pid)return h("div",{},topbar(p.name),h("div",{class:"card"},"No photos chosen."));
+ const B=BULK;let sel=null;const wrap=h("div");
+ const save=h("button",{class:"btn gold",style:{width:"100%",fontSize:"18px",minHeight:"56px"}},"");
+ function pick(g,k,i){
+  const G=B.groups[g];const get=(k,i)=>k==="s"?G.slots[i]:G.tray[i];
+  if(!sel){if(!get(k,i))return;sel={g,k,i};draw();return}
+  if(sel.g!==g){sel={g,k,i};if(!get(k,i))sel=null;draw();return}
+  if(sel.k===k&&sel.i===i){sel=null;draw();return}
+  const a=get(sel.k,sel.i),b=get(k,i);
+  const set=(k,i,v)=>{if(k==="s")G.slots[i]=v;else G.tray[i]=v};
+  set(sel.k,sel.i,b);set(k,i,a);G.tray=G.tray.filter(Boolean);sel=null;draw()
+ }
+ function skip(g){const G=B.groups[g];if(sel&&sel.g===g){const it=sel.k==="s"?G.slots[sel.i]:G.tray[sel.i];if(sel.k==="s"){G.slots[sel.i]=null;G.tray.push(it)}sel=null;draw()}}
+ function draw(){
+  wrap.replaceChildren();
+  let total=0;
+  B.groups.forEach((G,g)=>{
+   total+=G.slots.filter(Boolean).length;
+   const grid=h("div",{class:"grid"});
+   LOCS.forEach((L,i)=>{const it=G.slots[i];const on=sel&&sel.g===g&&sel.k==="s"&&sel.i===i;
+    grid.append(h("div",{class:"slot"+(L.ar===1?" sq":""),style:on?{outline:"4px solid var(--gold)",outlineOffset:"-4px"}:{},onclick:()=>pick(g,"s",i)},it?h("img",{src:url(it.thumb)}):h("div",{class:"plus"},"\u2014"),h("span",{},(i+1)+". "+L.n)))});
+   const tray=G.tray.length?h("div",{},h("div",{class:"muted",style:{margin:"10px 0 4px"}},"Extra photos (not used). Tap one, then tap a spot to use it."),h("div",{class:"grid"},G.tray.map((it,i)=>{const on=sel&&sel.g===g&&sel.k==="t"&&sel.i===i;return h("div",{class:"slot",style:on?{outline:"4px solid var(--gold)",outlineOffset:"-4px"}:{},onclick:()=>pick(g,"t",i)},h("img",{src:url(it.thumb)}),h("span",{},"extra"))}))):null;
+   const dt=h("input",{type:"date",value:G.date,onchange:e=>{if(e.target.value)G.date=e.target.value}});
+   const tx=h("input",{type:"text",value:G.treatment,placeholder:"Treatment at this visit",onchange:e=>{G.treatment=e.target.value}});
+   wrap.append(h("div",{class:"card"},
+    h("div",{class:"row"},h("div",{class:"grow"},h("label",{class:"f"},"Visit date (from the photos)"),dt),h("div",{class:"grow"},h("label",{class:"f"},"Treatment"),tx),
+     B.groups.length>1?h("button",{class:"btn alt sm",onclick:()=>{B.groups.splice(g,1);sel=null;draw()}},"Remove visit"):null),
+    h("div",{class:"muted",style:{margin:"8px 0"}},"Wrong spot? Tap a photo, then tap where it should go. They swap."),
+    grid,tray,
+    h("div",{class:"row",style:{marginTop:"8px"}},h("button",{class:"btn alt sm",disabled:!(sel&&sel.g===g),onclick:()=>skip(g)},"Skip selected photo"))))
+  });
+  save.textContent=total?"Save "+total+" photos in "+B.groups.length+" visit"+(B.groups.length>1?"s":""):"No photos";save.disabled=!total
+ }
+ save.onclick=async()=>{
+  save.disabled=true;save.textContent="Saving\u2026";
+  const before=(await visitsOf(pid)).length;let last=null;
+  for(const G of B.groups){if(!G.slots.some(Boolean))continue;
+   const v=await newVisit(pid,G.date,G.treatment.trim());last=v;
+   for(let i=0;i<LOCS.length;i++)if(G.slots[i])await savePhoto(pid,v.id,LOCS[i].k,G.slots[i])}
+  BULK=null;toast("Saved");
+  const after=(await visitsOf(pid)).length;
+  const st=after>=2?{name:"compare",pid,b:last.id}:{name:"patient",pid};
+  history.replaceState(st,"");route=st;render()
+ };
+ draw();
+ return h("div",{},topbar(p.name+" \u2013 new photos"),
+  h("div",{class:"banner"},"The app read the date from each photo and put the photos in shooting order: "+LOCS.map(l=>l.n).join(", ")+". Check the dates and spots, then save."),
+  wrap,save)
 };
 
 /* ------ camera ------ */

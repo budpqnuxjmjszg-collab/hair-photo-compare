@@ -14,6 +14,7 @@ Free tool for providers. Take the same hair photos each visit, then show the pat
 
 ## Features
 - Patients, visits, 8 photo spots (same list as HairPhotoTool: front, left, right, back, top, 3 trichoscopy)
+- Add photos: pick many at once. The app reads each photo's date, makes one visit per day, and fills the spots in shooting order. Tap two photos to swap.
 - Camera with a guide outline and a faint copy of the last visit to line up
 - Compare: side by side, slider, fade, full-screen "Show patient", print
 - PowerPoint export (same look as HairPhotoTool deck: title slide, timeline, one slide per spot)
