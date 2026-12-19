@@ -101,6 +101,7 @@ const LOCS=[
  {k:"tb",n:"Trichoscopy back",ar:1,g:"tri"}
 ];
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const CLASS_EMB={"front":[0.008,-0.0353,-0.0176,0.0019,-0.0068,-0.0342,-0.0034,-0.1261,-0.0166,0.0108,0.0057,-0.0017,0.0286,0.0049,-0.0065,0.0154,0.0145,-0.0014,0.012,0.0122,0.0427,0.0297,0.009,-0.0256,0.0016,-0.0236,0.0206,-0.0127,-0.0126,-0.0047,0.0312,-0.0282,-0.0041,-0.0009,-0.0065,0.0017,0.0259,0.0028,-0.0005,0.0138,-0.0286,0.0162,-0.0049,0.0161,0.0237,0.0309,0.0121,0.0215,0.0203,0.0011,-0.0276,-0.0075,0.0427,-0.0438,-0.0191,-0.0152,-0.0135,-0.0166,0.0274,0.0131,0.0443,-0.0229,0.0064,-0.0134,0.0184,-0.0045,0.0167,-0.0065,-0.0174,0.0288,-0.0024,-0.0169,0.0102,0.0155,-0.0117,0.0008,0.0128,-0.0049,-0.0032,-0.0164,-0.0017,0.0153,-0.0039,0.0016,-0.0027,-0.0112,0.0395,0.0163,-0.0408,-0.032,-0.0079,0.0155,-0.1628,0.0303,-0.0107,-0.0071,-0.0018,-0.0199,0.0282,0.0096,0.0108,-0.0178,0.0194,-0.0014,-0.0237,0.0067,0.0079,0.0051,0.0276,0.0102,0.0074,-0.0011,-0.0268,0.027,0.0036,-0.0033,0.018,0.0051,-0.0003,-0.0287,-0.0257,-0.047,-0.0011,-0.0446,-0.0029,0.0052,-0.0127,0.0133,0.0019,0.0186,-0.0168,-0.0211,-0.025,0.5912,0.0006,-0.0024,-0.0325,-0.0048,-0.0003,-0.0106,-0.0225,-0.0095,-0.0253,-0.0054,-0.0191,-0.0289,-0.026,-0.0059,0.007,-0.0313,0.0184,-0.0053,0.0423,-0.01,-0.0157,-0.0161,0.0104,0.0143,-0.0145,-0.0045,-0.0152,-0.0046,-0.0053,-0.0312,-0.0178,0.0019,0.0074,-0.0134,0.0017,-0.035,-0.0197,-0.031,-0.0094,-0.0096,-0.0131,0.014,0.0032,0.0147,0.0016,-0.0112,-0.0157,0.0085,-0.0077,-0.0108,-0.0226,-0.0086,0.0137,0.0036,0.0221,-0.0143,-0.0266,0.0092,0.0411,0.0007,0.0377,-0.0137,0.0067,0.0109,0.0074,0.0033,0.0069,-0.0206,-0.05,-0.0032,0.0042,0.0101,0.0181,-0.0169,0.0036,-0.0106,-0.0101,0.0128,0.0182,0.0289,0.0177,0.0043,0.0029,-0.0154,0.0479,0.0084,0.0181,-0.0146,0.0045,0.0186,-0.0212,-0.0172,0.0027,-0.002,0.0055,0.0044,0.0247,0.0149,-0.0079,-0.0079,0.0093,-0.0126,0.0254,-0.0171,-0.0458,0.0035,-0.0007,0.0145,-0.0158,-0.0167,-0.0498,-0.0091,0.0254,-0.003,-0.0105,-0.0055,0.0306,-0.0256,0.0387,0.0058,-0.0336,-0.0028,-0.0218,0.0077,0.018,0.0307,-0.0232,0.0197,0.03,-0.0231,-0.0081,-0.0104,0.0161,0.005,-0.0129,-0.0566,-0.0106,-0.0015,-0.0222,-0.0064,-0.014,0.0036,0.0177,0.0103,-0.0201,-0.0009,-0.0089,0.0107,0.032,-0.0006,0.0123,0.0346,-0.0035,0.0234,0,-0.021,-0.0027,-0.0148,0.0354,-0.007,0.0093,0.0064,-0.0194,-0.0198,0.0096,-0.0172,-0.0011,-0.004,0.0073,0.0002,-0.0146,0.0191,0.0033,-0.0004,-0.001,-0.0231,-0.0051,0.0032,0.5908,-0.0005,0.014,0.0356,0.0131,-0.0226,0.0168,0.0023,0.012,0.0126,0.0272,0.0305,-0.0323,-0.0092,0.0027,-0.002,0.0335,-0.2815,0.0106,0.0129,0.0037,-0.0326,-0.0017,-0.0024,0.0127,0.0194,0.0128,-0.0403,-0.0108,0.005,-0.006,-0.036,-0.0142,0.003,-0.0187,0.0112,-0.0091,-0.0212,0.0159,0.0018,0.0026,0.009,0.0201,0.0077,-0.0063,0.0015,-0.0142,0.0136,0.0133,0.008,-0.0091,-0.0212,0.0239,0.0022,0.0106,-0.0464,-0.0064,-0.005,0.0069,-0.0164,-0.0039,0.0242,-0.0044,-0.01,-0.0052,-0.01,-0.0375,0.0064,0.0042,-0.0042,0.004,0.0126,-0.0009,0.0188,-0.0082,0.0092,-0.0313,0.0022,-0.004,-0.0283,-0.0087,0.0032,0.0265,0.0045,-0.0012,0.0194,-0.0023,0.0332,0.0107,0.0161,0.0179,0.0133,0.0278,-0.0081,0.0135,-0.0172,0.017,0.0239,0.0146,0.0234,0.0106,0.0033,0.017,-0.0079,0.0218,0.0198,-0.0006,-0.0563,-0.0062,-0.02,0.0312,-0.0175,0.0122,0.0023,-0.0168,0.019,0.0084,-0.0341,-0.0214,0.0101,-0.033,0.0187,0.0152,0.0239,0.0179,-0.0187,-0.0151,0.0215,-0.0148,-0.0447,-0.0145,-0.0051,-0.01,-0.0105,-0.0342,0.0098,0.0251,0.0188,0.0375,-0.0192,-0.0041,-0.0371,0.027,-0.0083,-0.0076,-0.0247,-0.0198,-0.0252,-0.0294,0.0065,0.0005,-0.0071,-0.0254,0.0188,0.0088,-0.0244,-0.0188,0.0049,-0.0256,0.0136,-0.0077,-0.0074,0.0006,0.0135,-0.0058,0.0199,-0.007,0.0435,-0.0196,-0.0621,0.0079,-0.0282,0.0103,-0.0261,-0.0227,0.0203,0.0102,-0.001,-0.0043,0.0102,0.0004,0.0273,-0.0135,-0.0133,0.0016,0.0011,-0.0273,0.008,-0.0113,-0.0113,-0.0166,0.0177,0.0363,0.0183,0.0319,0.0092,-0.0075,-0.0119,-0.0045,-0.0016],"side":[-0.0045,-0.0227,0,0.0003,-0.0245,-0.0358,-0.0004,-0.1349,-0.0202,0.0357,0.0155,0.0043,0.02,0.001,-0.0238,-0.0179,0.0062,0.0127,0.0204,-0.0006,0.0274,0.0279,0.0031,-0.0186,-0.0143,-0.0325,0.0066,0.0024,-0.0151,-0.0089,0.0168,-0.023,0.0012,0.0198,-0.0051,0.0066,0.0349,0.0047,0.0037,0.0093,-0.0099,0.0101,-0.0126,0.004,0.0119,0.0076,0.0105,0.0202,0.0091,0.0048,-0.0057,-0.0202,0.0225,-0.0381,-0.0072,-0.0101,-0.0103,0.0049,0.0203,0.0071,0.0528,-0.0195,-0.0045,-0.0141,0.0315,0.0216,-0.0038,0.0147,-0.0051,0.0357,-0.0011,-0.0085,0.0071,0.0079,-0.0139,0.0027,0.0152,-0.0193,0.0061,-0.0071,-0.0167,0.0381,-0.0145,0.0357,-0.0044,-0.0063,0.035,0.007,-0.0142,-0.0249,0.0092,0.0239,-0.169,0.0653,-0.0186,-0.0001,0.0168,0.0087,0.0365,-0.0066,0.0015,-0.0168,0.031,-0.0036,-0.017,-0.0214,0.0094,-0.0107,0.0295,0.013,-0.0037,0.009,-0.0296,0.0315,0.0038,-0.0232,0.0309,-0.0004,0.0102,-0.0145,-0.0507,-0.041,0.0026,-0.0259,0.0074,0.014,-0.016,0.018,-0.0112,0.0176,-0.0439,0.0077,-0.0303,0.5723,0.0056,-0.0094,-0.0404,0.0008,0.0014,-0.0173,-0.0249,-0.0065,-0.0269,-0.0255,-0.0034,-0.0158,-0.0197,0.0044,0.011,-0.0343,0.0418,-0.0046,0.0341,-0.0085,-0.0235,-0.0225,0.0091,-0.012,0.0054,0.0009,-0.0149,-0.0004,-0.0156,-0.0118,-0.0033,-0.0002,-0.0072,-0.0142,-0.0047,-0.0129,-0.0146,-0.0178,0.0128,-0.0045,-0.0234,0.0055,0.0025,-0.0002,-0.0021,-0.027,-0.0133,0.004,-0.0067,-0.0003,-0.0142,-0.0069,0.006,0.0267,-0.0055,-0.0045,-0.0336,-0.0131,0.0297,-0.0078,0.0257,-0.0122,-0.0059,0.0155,-0.0028,-0.0145,0.0212,-0.0079,-0.0252,-0.0112,0.0149,0.0195,0.0271,-0.0209,0.0266,-0.0131,-0.0069,0.0011,0.0252,0.0353,0.0319,0.0088,-0.013,-0.022,0.0297,-0.019,0.0277,-0.0056,-0.0102,0.0309,-0.018,-0.0008,-0.0191,-0.0173,0.0021,-0.0011,0.0363,0.0427,-0.0401,0.0067,0.0227,0.0019,0.0212,-0.0164,-0.0439,0.0098,0.015,0.0063,-0.0197,-0.0014,-0.0471,-0.0043,0.0224,0.0055,-0.0066,-0.0059,0.017,-0.0159,0.0583,-0.002,-0.0459,0.0143,-0.012,0.0117,0.0245,0.0191,-0.0162,-0.0034,0.0248,-0.0233,-0.0093,-0.0205,0.0149,0.035,-0.0023,-0.0441,-0.0095,-0.0118,-0.0403,0.0091,0.0002,0.0005,0.017,-0.0268,-0.0016,-0.0117,0.0213,0.0007,0.0311,0.0147,0.013,0.0353,-0.0039,0.032,-0.0121,-0.0196,0.0245,-0.0062,0.0387,-0.0146,0.0047,-0.0109,-0.0078,-0.0114,0.0053,-0.009,-0.0095,0.0001,-0.0007,0.0022,0.0112,0.0071,0.0058,0.0209,-0.0308,0.0067,-0.0025,0.0114,0.5714,0.0007,0.0152,0.0303,0.0018,-0.0345,-0.0162,0.0017,0.0222,0.0276,0.0178,0.0268,-0.0273,0.0105,0.0067,0.0108,0.0163,-0.2914,0.0089,-0.003,0.0118,-0.0245,-0.0136,-0.0252,0.0055,0.0097,0.0387,-0.0344,-0.0123,0.0106,0.0101,-0.014,0.0037,0.0182,-0.0102,0.0185,-0.0272,-0.0278,0.0193,-0.0033,0.0116,0.0082,0.0023,-0.0111,-0.0173,-0.0149,-0.0191,0.0353,-0.0083,-0.0135,-0.015,-0.0282,0.0118,0.003,0.0066,-0.0533,-0.0171,-0.0176,0.0138,-0.0114,0.0021,0.0443,0.0009,-0.031,-0.0235,-0.0027,-0.0322,-0.0015,0.0184,-0.0227,0.0039,0.0096,0.0111,0.0232,-0.0032,0.0155,-0.0194,0.0144,0.0042,-0.0309,-0.0078,0.0237,0.0249,0.0153,-0.0014,0.0355,-0.0134,0.0524,0.0359,0.0128,0.0349,0.0015,0.0387,-0.028,0.0256,-0.0219,0.0013,0.0146,0.0167,0.0068,0.0158,0.0378,-0.0139,0.008,0.0035,0.0292,-0.0164,-0.0332,0.0054,-0.0168,0.0148,-0.0136,0.0261,0.0193,-0.0278,0.0103,0.0112,-0.0253,-0.0193,-0.0082,-0.0104,0.0241,-0.0154,0.0108,0.0183,-0.0103,-0.0197,0.0241,-0.0295,-0.0476,-0.0285,-0.0174,-0.0075,0.0012,-0.0268,-0.0113,0.0064,0.0096,0.0294,-0.0145,-0.006,-0.0528,0.0406,-0.0192,-0.0143,0.0013,-0.0154,-0.0297,-0.0308,0.014,-0.0146,-0.0046,-0.0416,0.0207,0.0175,-0.0467,-0.0303,0.0062,-0.0218,0.0269,-0.0144,-0.0128,0.0037,0.007,0.0151,0.0074,-0.0109,0.0636,-0.0091,-0.0731,0.0422,-0.027,0.0069,-0.0452,0.003,-0.0069,0.0054,0.0009,-0.0012,0.0061,-0.0055,0.0225,-0.0157,-0.002,0.0139,0.0169,-0.0428,-0.0034,-0.0062,-0.0113,-0.0218,0.0219,0.028,0.016,0.0105,0.021,0.0028,0.0006,-0.0266,-0.0167],"back":[0.0113,-0.0207,-0.0104,0.0191,0.0034,-0.0068,0.0065,-0.1318,-0.0171,0.0257,0.0162,0.0114,0.0334,-0.013,-0.0269,-0.0128,0.0051,0.0115,0.0096,0.0019,0.0204,0.0401,0.0186,-0.0156,-0.0012,-0.0323,0.0103,-0.003,-0.0125,0.0117,0.0031,-0.0217,-0.0099,-0.017,0.0054,0.0047,0.0335,0.0246,0.0143,0.0208,-0.0171,0.0061,-0.0078,-0.0042,0.0188,0.0005,0.0133,0.0209,0.002,0.006,-0.0202,-0.047,0.0337,-0.0244,-0.0033,0.0042,-0.015,-0.0165,0.0045,-0.0037,0.0491,-0.0146,0.0005,0.0043,0.032,0.0189,-0.014,0.0025,-0.0014,0.0286,-0.0155,-0.0097,0.0113,-0.0215,0.0021,-0.0038,0.0183,-0.0074,0.015,0.0015,-0.0087,0.0201,-0.0011,0.0264,-0.0036,-0.0088,0.023,0.009,-0.0204,-0.0213,0.0344,0.0077,-0.1696,0.0541,-0.0237,0.0122,0.0206,-0.0183,0.0167,-0.0188,0.0077,-0.0212,0.0143,0.0098,-0.019,-0.0031,0.0009,-0.0098,0.0117,0.0259,0.0084,0.0095,-0.0302,0.0312,0.0029,-0.0003,0.0267,-0.0032,-0.0026,-0.0029,-0.039,-0.0596,0.0009,-0.0489,0.0196,0.0169,-0.0182,0.0211,-0.0119,0.0266,-0.0422,0.0124,-0.0197,0.5809,-0.0019,-0.0125,-0.0214,-0.0243,0.0124,-0.0059,-0.0217,-0.0027,-0.0396,-0.0142,-0.0157,-0.0229,-0.0281,0.0213,0.0108,-0.0197,0.0189,0.0038,0.0429,0.0176,-0.002,-0.0102,0.0087,-0.0086,-0.0102,-0.0169,-0.0254,0.0141,-0.0126,-0.0016,0.0051,0.0051,0.0001,-0.0179,0.0074,-0.0055,-0.0184,-0.012,0.0108,0.0051,-0.0297,0.001,-0.0069,0.0125,-0.0005,-0.0124,-0.0286,0.0151,-0.0095,-0.0121,-0.0296,-0.0151,0.0066,0.0084,0.0169,-0.028,0.0036,-0.019,0.0088,-0.0138,0.0151,-0.0058,-0.0256,0.0211,0.0052,0.0049,0.0217,0.0079,-0.0269,0.0077,0.016,0.025,0.0314,-0.0366,0.0203,-0.0082,0.0006,0.0234,0.0169,0.0353,0.0048,0.0217,-0.0058,-0.0192,0.0216,-0.0175,0.0144,-0.0215,-0.0187,0.0257,-0.0049,-0.0031,-0.0068,-0.0197,0.0036,-0.0098,0.0277,0.0366,-0.0085,0.0104,0.0108,-0.0166,0.014,0.0002,-0.0475,0.0291,0.0043,0.0087,-0.0279,-0.0111,-0.0293,0.0124,0.0327,-0.0138,-0.0111,0.0079,0.0315,-0.0015,0.0326,0,-0.0473,0.0187,-0.0258,0.0187,0.0207,0.0085,-0.0335,0.0114,0.0187,-0.0155,-0.0161,-0.0235,0.0129,0.0244,0.001,-0.0487,-0.014,-0.0432,-0.027,-0.0054,-0.0153,0.0027,-0.0013,-0.0025,-0.0074,0.0142,-0.0003,0.0051,0.0316,0.0223,0.0329,0.0353,0.0108,0.0018,-0.0094,-0.0036,0.0165,0.0017,0.0512,-0.0093,0.0083,-0.0042,-0.0184,-0.0237,-0.0058,-0.0099,0.0041,0.0015,0.0125,-0.0142,0.008,-0.0123,-0.0049,-0.0072,-0.0389,-0.0061,-0.0023,0.0125,0.5796,0.0107,0.0148,0.0391,0.0123,-0.0122,0.0014,0.0217,0.0293,0.0239,-0.0018,0.0111,-0.0344,-0.0186,0.0106,0.0111,0.0128,-0.2854,0.0212,-0.0322,0.0078,-0.0173,-0.0161,-0.0087,-0.0007,0.0129,0.0308,-0.0225,-0.0079,0.0098,0.0396,-0.0038,-0.0046,0.014,0.0099,0.0117,-0.0099,-0.027,0.0213,0.0009,0.0171,0.0078,-0.0026,-0.0131,-0.0079,-0.004,-0.0137,0.0159,-0.0043,-0.0118,-0.0221,-0.0137,0.0221,0.0086,0.0105,-0.0152,-0.0188,0.0015,0.0024,-0.0282,0.0041,0.0346,0.0172,-0.0305,-0.014,-0.0126,-0.0432,-0.0192,0.0379,-0.0061,0.0015,0.0079,0.0091,0.0161,-0.0008,0.0202,-0.0224,-0.0017,0.0003,-0.0187,0.001,0.0132,0.0169,-0.0052,-0.0049,0.0256,-0.0196,0.0441,0.0167,0.0091,0.0342,0.0178,0.0192,-0.0081,0.0133,-0.0107,-0.0103,-0.0027,0.0096,0.0021,0.0236,0.0295,-0.0101,-0.029,0.0072,0.0294,0.0069,-0.0375,-0.0191,-0.0341,0.0271,0.0087,0.0003,-0.0242,-0.0205,0.0275,0.0203,-0.0364,-0.0047,-0.006,-0.027,0.0171,0.0158,0.0175,0.0242,0.0025,-0.0254,0.0283,-0.0165,-0.056,-0.0228,-0.0318,-0.0078,-0.0181,-0.0302,-0.005,-0.0054,0.0328,0.0206,-0.029,0.0061,-0.0554,0.0306,-0.0238,-0.0025,-0.0016,-0.0094,-0.0264,-0.0266,0.0112,-0.0039,-0.0134,-0.0091,0.0034,0.0047,-0.026,-0.0138,0.0202,-0.0091,0.0123,0.0058,-0.0009,0.0151,0.0103,0.0226,-0.0006,-0.0172,0.0547,-0.0119,-0.0701,0.024,-0.0224,0.0015,-0.0226,-0.0124,-0.0091,0.0167,0.0084,-0.0116,0.002,-0.0066,0.029,0.0084,-0.0029,0.0328,0.0294,-0.0431,0.0167,0.02,-0.0186,-0.0329,0.0152,0.0153,0.0091,0.0178,-0.0025,0.0162,-0.0253,-0.0157,0.0147],"top":[-0.0015,-0.0051,-0.0101,-0.0081,0.0082,-0.0137,0.0049,-0.132,-0.0083,0.027,-0.008,0.0266,0.0096,-0.0013,-0.0402,-0.0134,-0.0082,-0.0043,0.0258,0.0139,0.0124,0.038,0.0209,-0.0207,0.0037,-0.0206,0.0143,0.0016,-0.0199,0.0029,0.0142,-0.0123,0.004,-0.0157,0.0038,0.0111,0.0257,-0.0091,0.0104,0.0278,-0.0143,0.0048,-0.0226,0.0066,0.03,0.0045,0.0042,0.0102,0.0149,0.031,-0.0102,-0.0285,0.0624,-0.0265,0.0101,-0.0068,-0.0278,-0.0052,0.0393,0.0127,0.0263,0.0056,0.0184,0.0187,0.0428,0.027,0.0056,-0.0155,-0.0113,0.031,-0.0327,-0.0128,-0.018,-0.0013,-0.0151,-0.0317,0.0184,-0.0221,-0.0072,-0.0044,-0.0186,0.0272,-0.014,0.0308,0.0016,-0.0048,0.0258,0.024,-0.0314,-0.01,0.0107,0.0221,-0.1686,0.039,-0.0177,-0.0057,0.0046,-0.0205,0.0206,-0.0214,0.0239,-0.0205,0.0077,-0.0152,-0.0166,0.0204,0.0137,0.0156,0.0108,0.0149,0.0003,0.0097,-0.0134,0.0282,-0.0182,0.0046,0.0372,-0.0033,-0.0055,-0.0171,-0.0426,-0.043,0.0107,-0.0168,-0.0055,0.0304,-0.0187,0.0047,0.0054,0.0108,-0.0398,-0.0077,-0.0268,0.559,-0.0159,0.0006,-0.034,0.0109,-0.0159,-0.0148,-0.0015,-0.0141,-0.0366,-0.0098,-0.0341,-0.0305,-0.051,0.0152,0.0145,-0.0253,0.0483,0.0099,0.0241,-0.0194,-0.0181,-0.0031,0.0217,-0.0017,0.0009,0.0023,0.0074,-0.0223,-0.0149,-0.0109,-0.0289,0.0247,-0.011,-0.0122,0.0049,-0.02,-0.0125,-0.0305,-0.0153,-0.0083,-0.0262,0.0104,0.0045,-0.0123,0.0005,-0.019,-0.0244,0.0039,-0.006,0.0114,-0.0204,-0.0066,0.0143,0.0261,0.0302,-0.0078,-0.022,0.004,-0.0005,-0.0095,0.0193,-0.016,-0.0283,0.0118,0.003,-0.0075,0.019,-0.0086,-0.0505,-0.0187,-0.0076,0.0264,0.0422,-0.0077,0.025,-0.0389,-0.0241,-0.0145,0.0114,0.0341,0.0378,0.0134,-0.0137,-0.0149,0.0164,0.0021,0.0394,-0.0035,-0.0128,0.0233,-0.011,-0.0022,-0.0077,-0.0296,-0.0002,0.0153,0.0279,0.0203,-0.0239,-0.0221,0.0076,-0.0089,0.0233,-0.0079,-0.0274,0.0057,-0.0004,0.0458,-0.0246,-0.0402,-0.0305,0.0052,0.0234,-0.025,-0.0326,0.0219,0.0276,-0.0212,0.0624,0.0307,-0.0482,0.0035,-0.0031,0.0085,0.0185,0.015,-0.0132,0.0343,0.0275,-0.0208,-0.0062,0.0068,-0.0025,0.0172,-0.0132,-0.0566,0.0099,0.0061,-0.0027,-0.0281,-0.0289,0.0239,-0.0037,-0.0089,-0.0094,-0.0023,0.0012,-0.0017,0.0387,0.015,0.0384,0.0333,0.0163,0.0172,-0.0176,-0.039,-0.0081,-0.0031,0.0096,0.0041,0.0155,-0.0012,-0.0315,-0.0255,0.0152,-0.0338,-0.0059,-0.0021,-0.006,0.0019,-0.0037,0.019,0.0081,0.0004,-0.0411,-0.0059,0.0043,0.0128,0.558,0.0157,0.0043,0.0143,-0.0057,-0.0174,0.0035,0.0162,0.0249,0.01,0.011,0.0287,-0.0076,-0.0124,0.0071,0.0194,0.0212,-0.2968,-0.0149,-0.0118,0.0031,-0.0287,-0.0226,-0.0207,-0.0025,0.0111,0.0224,-0.015,0.0063,0.0187,0.0415,-0.0152,0.0097,0.0182,0.0126,0.0117,-0.0031,-0.0072,0.0084,0.0088,0.037,-0.0346,0.0092,-0.0195,0.0009,-0.023,-0.0375,0.0339,-0.0149,-0.002,-0.0014,-0.0398,0.0166,0.0143,0.0156,-0.0375,-0.0198,0.0007,0.024,0.0037,0.0078,0.0262,0.0353,-0.0046,-0.0272,-0.0424,-0.0326,-0.0033,0.0184,-0.0302,-0.0117,0.0155,-0.0023,0.0243,0.0114,0.0187,-0.0224,0.0064,-0.0215,-0.0247,0.0071,0.0164,0.032,0.0206,0.0396,0.0471,0.0191,0.0489,0.0233,-0.0044,0.0417,0.0059,0.0439,-0.0127,0.0152,-0.0166,0.0109,0.0199,0.0198,0.0158,0.0269,0.0221,-0.0141,-0.0073,-0.0058,0.0435,0.019,-0.041,-0.0126,-0.0324,0.003,-0.0035,0.007,-0.0021,-0.0368,0.0043,0.0113,-0.0507,-0.0299,0.0021,-0.0231,0.0194,0.0094,0.0151,0.0247,-0.0323,-0.0227,0.0323,-0.0172,-0.054,-0.0307,-0.0166,-0.0154,-0.0062,-0.0266,0.0169,0.0083,0.0109,0.0169,-0.0068,-0.0499,-0.057,0.0326,-0.0249,-0.0253,-0.0131,-0.0038,-0.0272,-0.0268,0.0121,-0.0165,0.0047,-0.0235,0.0173,-0.0017,-0.039,-0.0184,0.0078,-0.0262,0.0202,-0.0065,-0.0296,-0.0103,-0.0097,0.0244,0.0085,-0.0086,0.0452,-0.017,-0.054,0.0208,-0.0237,0.0296,-0.0524,-0.01,0.0024,0.0031,0.0393,0.0192,-0.0163,-0.0178,0.0234,-0.0277,-0.0381,0.0136,0.0277,-0.0445,0.011,0.0038,0.0224,-0.014,0.0153,0.017,0.0142,0.02,0.0108,0.0153,-0.011,-0.0398,-0.0157],"closeup":[0.0162,-0.0097,-0.0123,-0.0007,0.0148,-0.0259,0.0188,-0.1143,0.0262,0.0067,0.0043,0.0095,-0.0163,-0.0123,-0.0166,0.0184,0.0061,-0.0029,0.0075,0.0195,0.0006,0.0203,0.0059,-0.0235,0.0227,0.0037,0.0196,0.0125,-0.0185,0.0078,0.0318,-0.039,0.0075,-0.01,-0.03,0.0213,0.0402,-0.0267,-0.0021,0.0014,-0.0167,-0.0104,-0.0217,0.0055,0.0124,0.0205,0.0354,0.0175,0.0084,0.0199,-0.0096,-0.0232,0.0386,-0.0149,0.018,-0.0186,0.0041,-0.0066,0.0556,0.02,0.0274,-0.0141,-0.0071,-0.0096,0.0222,0.0185,0.024,-0.0246,-0.006,0.0443,-0.0204,-0.0202,0.009,0.0437,-0.0086,-0.0332,0.0021,-0.0139,-0.0035,-0.0111,0.0178,0.0199,-0.0303,-0.0115,-0.0131,-0.0415,0.0456,0.0101,-0.0086,-0.0138,-0.0026,0.0186,-0.1567,0.0369,0.0307,-0.0029,0.0171,-0.0347,-0.0022,0.008,-0.0029,-0.033,-0.0122,-0.0111,-0.0022,0.0102,0.0018,0.0235,0.0251,0.0267,-0.0094,0.0059,-0.015,0.0278,-0.018,0.0153,0.0288,0.0076,0.0116,-0.0244,-0.0428,-0.0491,-0.0001,-0.0313,-0.0056,0.0109,-0.0197,-0.002,-0.0026,0.0003,-0.0134,0.0022,-0.0361,0.5828,-0.0067,0.0285,-0.0372,0.0013,0.0001,-0.0075,-0.0002,0.0027,-0.0351,0.0135,-0.0191,-0.0226,-0.0257,0.0071,0.0227,0.0002,0.0242,0.0028,0.0222,-0.0009,-0.0116,-0.0081,0.0171,0.0266,-0.0329,0.0097,0.018,-0.0162,-0.0219,-0.0116,-0.0196,0.0171,-0.0206,-0.0079,0.0129,-0.0335,-0.009,-0.0335,-0.0094,0.0083,-0.0081,0.017,0.0049,-0.0088,0.0038,-0.0305,-0.0237,0.0066,-0.0106,0.0079,-0.0081,-0.0187,0.0152,0.0257,0.0337,-0.0174,-0.0152,-0.0135,0.0123,0.0042,0.0353,-0.0095,-0.0256,-0.0045,0.022,-0.0069,-0.0083,-0.0033,-0.0478,-0.0011,-0.0106,0.0176,0.0254,-0.0068,0.0271,-0.0404,-0.0065,-0.0156,0.0156,0.0357,0.0287,0.018,0.0021,-0.0039,0.0029,-0.006,0.0037,-0.0012,-0.0166,-0.0014,0.009,-0.0181,0.0062,-0.0409,0.0062,0.0116,0.0335,0.0096,-0.0238,-0.0228,0.0175,-0.0023,0.0184,0.0024,-0.0269,0.017,0,0.0323,0.0017,-0.016,-0.0313,-0.0115,0.0197,-0.0051,-0.0033,-0.0054,0.0294,-0.0045,0.008,0.0134,-0.0362,0.0025,-0.0085,-0.0025,0.0103,0.0201,-0.0242,0.0304,0.0374,-0.0207,0.0253,0.0102,0.0183,0.0057,0.0052,-0.0381,-0.009,0.0316,-0.0334,-0.0161,-0.0328,0.0186,0.0016,-0.0038,-0.0114,-0.0109,0.003,0.0034,0.0398,0.0002,0.0409,0.0357,-0.0076,0.0001,-0.012,-0.0255,-0.0027,-0.0017,0.0381,0.0183,0.0102,-0.0014,-0.026,-0.0063,0.0131,-0.0186,-0.0017,-0.0156,-0.0352,-0.002,0.0071,0.0449,-0.0016,-0.0033,-0.0408,0.0116,-0.0017,0.0074,0.5826,0.0178,0.0073,0.0119,0.0014,-0.0297,0.0034,0.0112,0.0171,0.0282,0.0089,0.0283,-0.0229,-0.0185,0.016,0.015,0.0403,-0.2827,0.0015,-0.0003,0.0293,-0.0335,-0.0022,-0.0075,0.0322,0.0056,0.0081,-0.0084,0.0209,0.0148,0.0347,-0.0238,0.0049,-0.0117,-0.0256,0.0167,-0.0084,-0.0138,-0.0045,0.0111,0.0237,-0.0013,0.0084,-0.0059,0.0252,-0.0102,-0.0282,0.0322,0.008,0.0161,0.0154,-0.0292,-0.0022,0.0055,0.0171,-0.0273,-0.0178,0.0015,0.0327,0.003,-0.0126,0.0058,0.0145,0.0094,-0.0249,0,-0.0479,-0.0063,0.0126,-0.0258,0.002,-0.0059,-0.0147,0.0097,0.005,0.0027,-0.0119,0.0034,-0.0005,-0.0336,-0.0091,0.0123,0.0277,0.0061,0.0274,0.0174,0.0025,0.0535,0.0068,-0.0067,0.0204,0.0144,0.0209,-0.0075,0.0148,-0.016,0.0132,0.0219,0.0196,0.015,0.0129,0.0054,-0.0221,-0.0077,0.0232,0.0066,0.0111,-0.0425,-0.0236,-0.0258,0.0028,-0.0102,0.0178,-0.0028,-0.0221,0.0114,-0.0108,-0.0515,-0.0126,0.0035,-0.0303,0.0116,0.0132,0.02,0.0206,-0.0175,-0.0067,0.0244,0.0071,-0.0697,-0.0342,-0.0016,-0.009,0.0051,-0.0279,0.0262,0.0244,-0.0161,0.021,-0.0092,-0.0065,-0.0505,0.0412,-0.0402,-0.0197,-0.0134,-0.0017,-0.0148,-0.0133,-0.0009,-0.004,-0.0024,-0.0294,0.0005,-0.0031,-0.0123,-0.0316,0.0202,-0.0295,0.0156,-0.0121,-0.0107,0.0128,0.0031,0.0091,0.0063,-0.0147,0.0366,0.0001,-0.0519,0.0115,-0.0211,0.0105,-0.0177,-0.0098,0.0247,0.0031,0.017,0.0126,0.0124,-0.0144,0.0011,-0.0235,-0.0201,0.002,0.0056,-0.0303,-0.0028,0.0168,0.0058,-0.0221,0.0157,0.0218,0.008,0.0307,-0.0044,-0.0095,0.0261,-0.0225,0.0192]};
 const DEFAULT_CONSENT="I agree that this clinic may take photos of my scalp and hair for my medical record and to track my treatment. I understand the photos are stored on the clinic's devices and are only shown to me and my care team unless I tick the boxes below. I can withdraw this consent at any time by telling the clinic.";
 const $=(s,e=document)=>e.querySelector(s);
 const uid=()=>crypto.randomUUID();
@@ -156,7 +157,7 @@ async function photoAt(vid,loc){const l=(await photosOfVisit(vid)).filter(p=>p.l
 async function savePhoto(patientId,visitId,loc,data){
  const old=await photoAt(visitId,loc);
  if(old){old.deleted=true;old.blob=null;old.thumb=null;old.updatedAt=now();await DB.put("photos",old)}
- const p={id:uid(),patientId,visitId,loc,blob:data.blob,thumb:data.thumb,w:data.w,h:data.h,updatedAt:now(),deleted:false};
+ const p={id:uid(),patientId,visitId,loc,blob:data.blob,thumb:data.thumb,w:data.w,h:data.h,emb:data.emb||null,updatedAt:now(),deleted:false};
  await DB.put("photos",p);changed();return p
 }
 async function newPatient(name,chart){const p={id:uid(),name,chart:chart||"",created:now(),updatedAt:now(),deleted:false,consent:null};await DB.put("patients",p);changed();return p}
@@ -231,23 +232,28 @@ SCREENS.patient=async({pid})=>{
  const vs=await visitsOf(pid);
  const sel=new Set(vs.map(v=>v.id));
  const bulkIn=h("input",{type:"file",accept:"image/*",multiple:true,style:{display:"none"},onchange:e=>{const fs=[...e.target.files];e.target.value="";if(fs.length)startBulk(pid,fs)}});
- const vlist=h("div");
+ const big={width:"100%",fontSize:"18px",minHeight:"58px",marginBottom:"10px"};
+ const vlist=h("div",{class:"list"});
  for(const v of vs){
   const ps=await photosOfVisit(v.id);
-  const cb=h("input",{type:"checkbox",checked:true,onchange:e=>{e.target.checked?sel.add(v.id):sel.delete(v.id)},onclick:e=>e.stopPropagation()});
-  vlist.append(h("div",{class:"item",onclick:()=>nav("visit",{pid,vid:v.id})},cb,h("div",{class:"grow"},h("div",{class:"t"},fmtDay(v.date)),h("div",{class:"muted"},(v.treatment||"No treatment noted")+" \u00B7 "+ps.length+" of "+LOCS.length+" photos")),"\u203A"))
+  vlist.append(h("div",{class:"item",onclick:()=>nav("visit",{pid,vid:v.id})},h("div",{class:"grow"},h("div",{class:"t"},fmtDay(v.date)),h("div",{class:"muted"},(v.treatment||"No treatment noted")+" \u00B7 "+ps.length+" photos")),"\u203A"))
  }
- if(!vs.length)vlist.append(h("div",{class:"muted",style:{padding:"12px 0"}},"No visits yet. Tap New visit."));
+ if(!vs.length)vlist.append(h("div",{class:"muted",style:{padding:"8px 0"}},"No visits yet."));
+ const deckBtn=h("button",{class:"btn",style:big,disabled:!vs.length,onclick:async e=>{const ch=vs.filter(v=>sel.has(v.id));if(!ch.length)return toast("Tick at least one visit");const b=e.target;b.disabled=true;b.textContent="Making PowerPoint\u2026";try{await buildDeck(p,ch)}catch(err){console.error(err);toast("PowerPoint failed: "+err.message,5000)}b.disabled=false;b.textContent="Make PowerPoint"}},"Make PowerPoint");
+ const pick=vs.length>2?h("details",{style:{margin:"-4px 0 10px"}},h("summary",{class:"muted"},"Choose which visits go in the PowerPoint"),vs.map(v=>h("label",{class:"chk"},h("input",{type:"checkbox",checked:true,onchange:e=>{e.target.checked?sel.add(v.id):sel.delete(v.id)}}),fmtDay(v.date)+(v.treatment?" \u00B7 "+v.treatment:"")))):null;
  return h("div",{},
   topbar(p.name,h("button",{class:"icon",onclick:()=>editPatient(p),"aria-label":"Edit"},"\u270E")),
-  h("div",{class:"card"},h("div",{class:"row"},p.chart?h("span",{class:"muted"},"Chart "+p.chart):null,p.consent?h("span",{class:"pill ok"},"Consent signed "+fmtDay(p.consent.date)):h("span",{class:"pill bad"},"No consent on file"),h("div",{class:"grow"}),h("button",{class:"btn alt sm",onclick:()=>nav("consent",{pid})},p.consent?"View consent":"Get consent"))),
-  h("button",{class:"btn gold",style:{width:"100%",fontSize:"18px",minHeight:"56px"},onclick:()=>bulkIn.click()},"Add photos (pick many at once)"),bulkIn,
-  h("div",{class:"muted",style:{margin:"6px 0 10px"}},"Shoot in this order each visit: "+LOCS.map(l=>l.n).join(", ")+". The app puts each photo in its place."),
-  h("div",{class:"row"},h("button",{class:"btn alt grow",onclick:()=>nav("newvisit",{pid})},"New visit with camera"),h("button",{class:"btn grow",disabled:vs.length<2,onclick:()=>nav("compare",{pid})},"Compare")),
-  h("h3",{style:{margin:"18px 0 4px"}},"Visits"),h("div",{class:"muted"},"Tick the visits to put in the PowerPoint."),
-  h("div",{class:"list"},vlist),
-  h("div",{class:"row",style:{marginTop:"10px"}},h("button",{class:"btn grow",disabled:!vs.length,onclick:async e=>{const ch=vs.filter(v=>sel.has(v.id));if(!ch.length)return toast("Tick at least one visit");e.target.disabled=true;e.target.textContent="Building\u2026";try{await buildDeck(p,ch)}catch(err){console.error(err);toast("PowerPoint failed: "+err.message,5000)}e.target.disabled=false;e.target.textContent="Make PowerPoint"}},"Make PowerPoint")))
+  h("button",{class:"btn gold",style:big,onclick:()=>bulkIn.click()},"Add photos"),bulkIn,
+  h("div",{class:"muted",style:{margin:"-4px 0 12px"}},"Pick all of one visit's photos at once. The app finds the date and puts each photo in its place."),
+  deckBtn,pick,
+  vs.length>=2?h("button",{class:"btn alt",style:big,onclick:()=>nav("compare",{pid})},"Compare visits"):null,
+  h("h3",{style:{margin:"16px 0 4px"}},"Visits"),vlist,
+  h("div",{class:"row muted",style:{marginTop:"16px"}},
+   p.consent?h("span",{},"Consent signed "+fmtDay(p.consent.date)+" "):h("span",{},"No consent on file "),
+   h("a",{href:"#",onclick:e=>{e.preventDefault();nav("consent",{pid})}},p.consent?"View":"Get consent"),
+   h("span",{},"\u00B7"),h("a",{href:"#",onclick:e=>{e.preventDefault();nav("newvisit",{pid})}},"Use the camera instead")))
 };
+
 async function editPatient(p){
  const n=h("input",{type:"text",value:p.name}),c=h("input",{type:"text",value:p.chart||""});
  const d=h("dialog",{},h("h3",{},"Edit patient"),h("label",{class:"f"},"Name"),n,h("label",{class:"f"},"Chart number"),c,
@@ -308,6 +314,62 @@ async function exifTime(file){
 }
 const ymd=ms=>{const d=new Date(ms);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 let BULK=null;
+/* ---- on-device photo sorter (AI). The photos never leave this device. Only the model files are downloaded, once. ---- */
+const CLS={front:"front",left:"side",right:"side",back:"back",top:"top",tf:"closeup",tt:"closeup",tb:"closeup"};
+const AI={
+ tf:null,proc:null,vis:null,
+ async load(onp){
+  if(this.vis)return;
+  const tf=await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.2");tf.env.allowLocalModels=false;
+  const M="Xenova/clip-vit-base-patch32";
+  this.proc=await tf.AutoProcessor.from_pretrained(M);
+  this.vis=await tf.CLIPVisionModelWithProjection.from_pretrained(M,{dtype:"q8",progress_callback:onp});
+  this.tf=tf;localStorage.setItem("hp_ai","1")
+ },
+ async embed(blob){
+  const im=await this.tf.RawImage.fromBlob(blob);const o=await this.vis(await this.proc(im));
+  const d=Array.from(o.image_embeds.data);const s=Math.sqrt(d.reduce((a,v)=>a+v*v,0));return d.map(v=>+(v/s).toFixed(4))
+ }
+};
+const dot=(a,b)=>{let s=0;for(let i=0;i<a.length;i++)s+=a[i]*b[i];return s};
+function classProbs(emb){const ks=Object.keys(CLASS_EMB);const sc=ks.map(k=>dot(emb,CLASS_EMB[k])*100);const m=Math.max(...sc);const ex=sc.map(v=>Math.exp(v-m));const z=ex.reduce((a,b)=>a+b);const o={};ks.forEach((k,i)=>o[k]=ex[i]/z);return o}
+async function ensureAI(busy){
+ if(AI.vis)return true;
+ if(CFG.ai==="off")return false;
+ if(localStorage.getItem("hp_ai")!=="1"){
+  if(!confirm("Smart sorting needs a one-time download of about 90 MB (the sorting helper, not your photos). Your photos are never uploaded.\n\nOK = download now\nCancel = sort by shooting order instead")){CFG.ai="off";await saveCfg();return false}
+ }
+ try{
+  await AI.load(p=>{if(p.status==="progress"&&p.file&&p.file.endsWith(".onnx"))busy.textContent="Downloading the sorting helper\u2026 "+Math.round(p.progress)+"%";else if(p.status==="initiate")busy.textContent="Getting the sorting helper ready\u2026"});
+  return true
+ }catch(e){console.error(e);toast("Smart sorting is not available now. Using shooting order.",4000);return false}
+}
+async function refEmbeds(pid,date){ // the patient's last photo for each spot, to match new photos against
+ const vs=(await visitsOf(pid)).filter(v=>v.date<date).reverse();const refs={};
+ for(const L of LOCS){for(const v of vs){const ph=await photoAt(v.id,L.k);if(!ph||!(ph.thumb||ph.blob))continue;
+   if(!ph.emb){ph.emb=await AI.embed(ph.thumb||ph.blob);await DB.put("photos",ph)}
+   refs[L.k]=ph.emb;break}}
+ return refs
+}
+function assignSlots(items,refs){
+ const pairs=[];const hasRefs=Object.keys(refs).length>0;
+ const zs=items.map(it=>classProbs(it.emb));
+ const cnt={h:0,c:0},rank=zs.map(z=>{const c=z.closeup>.5?"c":"h";return{c,r:cnt[c]++}});
+ const locIdx=L=>CLS[L.k]==="closeup"?{c:"c",i:LOCS.slice(5).indexOf(L)}:{c:"h",i:LOCS.slice(0,5).indexOf(L)};
+ items.forEach((it,r)=>{const z=zs[r];
+  LOCS.forEach((L,i)=>{
+   const tri=CLS[L.k]==="closeup";
+   if(tri&&z.closeup<.35)return;if(!tri&&z.closeup>.6)return;
+   const li=locIdx(L);
+   let s=li.c===rank[r].c?Math.max(0,.2-.05*Math.abs(rank[r].r-li.i)):0; // shooting order, kept inside each group (head views / close-ups)
+   s+=hasRefs?(refs[L.k]?dot(it.emb,refs[L.k]):.75):0;
+   s+=z[CLS[L.k]]*(hasRefs?.25:.5);
+   pairs.push({r,i,s})})});
+ pairs.sort((a,b)=>b.s-a.s);
+ const slots=LOCS.map(()=>null),used=new Set();
+ for(const p of pairs){if(used.has(p.r)||slots[p.i])continue;slots[p.i]=items[p.r];used.add(p.r)}
+ return{slots,tray:items.filter((_,r)=>!used.has(r))}
+}
 async function startBulk(pid,files){
  const busy=h("div",{class:"toast"},"Reading "+files.length+" photos\u2026");document.body.append(busy);
  try{
@@ -316,8 +378,19 @@ async function startBulk(pid,files){
   items.sort((a,b)=>a.key-b.key||(a.name<b.name?-1:1));
   const byDay=new Map();for(const it of items){const d=ymd(it.key);if(!byDay.has(d))byDay.set(d,[]);byDay.get(d).push(it)}
   const vs=await visitsOf(pid);const lastTx=vs.length?vs[vs.length-1].treatment||"":"";
-  const groups=[...byDay.entries()].map(([date,list])=>({date,treatment:lastTx,slots:LOCS.map((_,i)=>list[i]||null),tray:list.slice(LOCS.length)}));
-  BULK={pid,groups};nav("bulk",{pid})
+  const ai=await ensureAI(busy);let sorted=false;
+  const groups=[];
+  for(const[date,list]of byDay){
+   let g={date,treatment:lastTx,slots:LOCS.map((_,i)=>list[i]||null),tray:list.slice(LOCS.length)};
+   if(ai){
+    try{
+     let n=0;for(const it of list){busy.textContent="Sorting photo "+(++n)+" of "+list.length+"\u2026";it.emb=await AI.embed(it.thumb)}
+     const refs=await refEmbeds(pid,date);Object.assign(g,assignSlots(list,refs));sorted=true
+    }catch(e){console.error(e)}
+   }
+   groups.push(g)
+  }
+  BULK={pid,groups,sorted};nav("bulk",{pid})
  }catch(e){console.error(e);toast("Could not read photos: "+e.message,5000)}
  finally{busy.remove()}
 }
@@ -325,7 +398,8 @@ SCREENS.bulk=async({pid})=>{
  const p=await DB.get("patients",pid);
  if(!BULK||BULK.pid!==pid)return h("div",{},topbar(p.name),h("div",{class:"card"},"No photos chosen."));
  const B=BULK;let sel=null;const wrap=h("div");
- const save=h("button",{class:"btn gold",style:{width:"100%",fontSize:"18px",minHeight:"56px"}},"");
+ const save=h("button",{class:"btn gold",style:{width:"100%",fontSize:"18px",minHeight:"58px",marginBottom:"10px"}},"");
+ const saveDeck=h("button",{class:"btn",style:{width:"100%",fontSize:"18px",minHeight:"58px"}},"Save and make PowerPoint");
  function pick(g,k,i){
   const G=B.groups[g];const get=(k,i)=>k==="s"?G.slots[i]:G.tray[i];
   if(!sel){if(!get(k,i))return;sel={g,k,i};draw();return}
@@ -337,40 +411,41 @@ SCREENS.bulk=async({pid})=>{
  }
  function skip(g){const G=B.groups[g];if(sel&&sel.g===g){const it=sel.k==="s"?G.slots[sel.i]:G.tray[sel.i];if(sel.k==="s"){G.slots[sel.i]=null;G.tray.push(it)}sel=null;draw()}}
  function draw(){
-  wrap.replaceChildren();
-  let total=0;
+  wrap.replaceChildren();let total=0;
   B.groups.forEach((G,g)=>{
    total+=G.slots.filter(Boolean).length;
+   const hi={outline:"4px solid var(--gold)",outlineOffset:"-4px"};
    const grid=h("div",{class:"grid"});
    LOCS.forEach((L,i)=>{const it=G.slots[i];const on=sel&&sel.g===g&&sel.k==="s"&&sel.i===i;
-    grid.append(h("div",{class:"slot"+(L.ar===1?" sq":""),style:on?{outline:"4px solid var(--gold)",outlineOffset:"-4px"}:{},onclick:()=>pick(g,"s",i)},it?h("img",{src:url(it.thumb)}):h("div",{class:"plus"},"\u2014"),h("span",{},(i+1)+". "+L.n)))});
-   const tray=G.tray.length?h("div",{},h("div",{class:"muted",style:{margin:"10px 0 4px"}},"Extra photos (not used). Tap one, then tap a spot to use it."),h("div",{class:"grid"},G.tray.map((it,i)=>{const on=sel&&sel.g===g&&sel.k==="t"&&sel.i===i;return h("div",{class:"slot",style:on?{outline:"4px solid var(--gold)",outlineOffset:"-4px"}:{},onclick:()=>pick(g,"t",i)},h("img",{src:url(it.thumb)}),h("span",{},"extra"))}))):null;
-   const dt=h("input",{type:"date",value:G.date,onchange:e=>{if(e.target.value)G.date=e.target.value}});
-   const tx=h("input",{type:"text",value:G.treatment,placeholder:"Treatment at this visit",onchange:e=>{G.treatment=e.target.value}});
+    grid.append(h("div",{class:"slot"+(L.ar===1?" sq":""),style:on?hi:{},onclick:()=>pick(g,"s",i)},it?h("img",{src:url(it.thumb)}):h("div",{class:"plus"},"\u2014"),h("span",{},L.n)))});
+   const tray=G.tray.length?h("div",{},h("div",{class:"muted",style:{margin:"10px 0 4px"}},"Extra photos, not used. Tap one, then tap a spot to use it."),h("div",{class:"grid"},G.tray.map((it,i)=>{const on=sel&&sel.g===g&&sel.k==="t"&&sel.i===i;return h("div",{class:"slot",style:on?hi:{},onclick:()=>pick(g,"t",i)},h("img",{src:url(it.thumb)}),h("span",{},"extra"))}))):null;
    wrap.append(h("div",{class:"card"},
-    h("div",{class:"row"},h("div",{class:"grow"},h("label",{class:"f"},"Visit date (from the photos)"),dt),h("div",{class:"grow"},h("label",{class:"f"},"Treatment"),tx),
+    h("div",{class:"row"},h("div",{class:"grow"},h("label",{class:"f"},"Visit date"),h("input",{type:"date",value:G.date,onchange:e=>{if(e.target.value)G.date=e.target.value}})),h("div",{class:"grow"},h("label",{class:"f"},"Treatment"),h("input",{type:"text",value:G.treatment,placeholder:"Treatment at this visit",onchange:e=>{G.treatment=e.target.value}})),
      B.groups.length>1?h("button",{class:"btn alt sm",onclick:()=>{B.groups.splice(g,1);sel=null;draw()}},"Remove visit"):null),
-    h("div",{class:"muted",style:{margin:"8px 0"}},"Wrong spot? Tap a photo, then tap where it should go. They swap."),
+    h("div",{class:"muted",style:{margin:"8px 0"}},"Wrong spot? Tap a photo, then tap where it belongs."),
     grid,tray,
-    h("div",{class:"row",style:{marginTop:"8px"}},h("button",{class:"btn alt sm",disabled:!(sel&&sel.g===g),onclick:()=>skip(g)},"Skip selected photo"))))
+    sel&&sel.g===g?h("div",{class:"row",style:{marginTop:"8px"}},h("button",{class:"btn alt sm",onclick:()=>skip(g)},"Do not use this photo")):null))
   });
-  save.textContent=total?"Save "+total+" photos in "+B.groups.length+" visit"+(B.groups.length>1?"s":""):"No photos";save.disabled=!total
+  save.textContent=total?"Save "+total+" photos":"No photos";save.disabled=!total;saveDeck.disabled=!total
  }
- save.onclick=async()=>{
-  save.disabled=true;save.textContent="Saving\u2026";
-  const before=(await visitsOf(pid)).length;let last=null;
+ async function commit(thenDeck){
+  save.disabled=saveDeck.disabled=true;(thenDeck?saveDeck:save).textContent="Saving\u2026";
+  let last=null;
   for(const G of B.groups){if(!G.slots.some(Boolean))continue;
    const v=await newVisit(pid,G.date,G.treatment.trim());last=v;
    for(let i=0;i<LOCS.length;i++)if(G.slots[i])await savePhoto(pid,v.id,LOCS[i].k,G.slots[i])}
-  BULK=null;toast("Saved");
-  const after=(await visitsOf(pid)).length;
-  const st=after>=2?{name:"compare",pid,b:last.id}:{name:"patient",pid};
-  history.replaceState(st,"");route=st;render()
- };
+  BULK=null;
+  const all=await visitsOf(pid);
+  const st=(!thenDeck&&all.length>=2)?{name:"compare",pid,b:last.id}:{name:"patient",pid};
+  history.replaceState(st,"");route=st;
+  if(thenDeck){try{await buildDeck(p,all)}catch(err){console.error(err);toast("PowerPoint failed: "+err.message,5000)}}else toast("Saved");
+  render()
+ }
+ save.onclick=()=>commit(false);saveDeck.onclick=()=>commit(true);
  draw();
  return h("div",{},topbar(p.name+" \u2013 new photos"),
-  h("div",{class:"banner"},"The app read the date from each photo and put the photos in shooting order: "+LOCS.map(l=>l.n).join(", ")+". Check the dates and spots, then save."),
-  wrap,save)
+  h("div",{class:"banner"},B.sorted?"The app sorted the photos on this device (nothing was uploaded) and read the dates. Check them, then save.":"The app read the dates and put the photos in shooting order: "+LOCS.map(l=>l.n).join(", ")+". Check them, then save."),
+  wrap,save,saveDeck)
 };
 
 /* ------ camera ------ */
@@ -457,8 +532,8 @@ SCREENS.compare=async({pid,b})=>{
    const rng=h("input",{type:"range",min:0,max:100,value:50,style:{width:"100%"},oninput:e=>top.style.opacity=e.target.value/100});
    view=h("div",{},h("div",{class:"slider"},h("img",{src:url(A1.blob)}),top),rng,h("div",{class:"row",style:{justifyContent:"space-between"}},h("span",{class:"cap"},fmtMon(A.date)),h("span",{class:"cap"},fmtMon(B.date))))
   }else view=h("div",{class:"muted",style:{padding:"20px"}},"This view needs a photo from both visits.");
-  const modes=h("div",{class:"row noprint",style:{margin:"6px 0"}},[["sbs","Side by side"],["slide","Slider"],["fade","Fade"]].map(([k,n])=>h("button",{class:"btn sm "+(mode===k?"":"alt"),onclick:()=>{mode=k;draw()}},n)),h("div",{class:"grow"}),
-   h("button",{class:"btn gold sm",onclick:()=>cmp.classList.add("full")||enterFull()},"Show patient"),h("button",{class:"btn alt sm",onclick:()=>window.print()},"Print"));
+  const modes=h("div",{class:"row noprint",style:{margin:"6px 0"}},[["sbs","Side by side"],["slide","Slider"]].map(([k,n])=>h("button",{class:"btn sm "+(mode===k?"":"alt"),onclick:()=>{mode=k;draw()}},n)),h("div",{class:"grow"}),
+   h("button",{class:"btn gold sm",onclick:()=>cmp.classList.add("full")||enterFull()},"Show patient"));
   const exit=h("button",{class:"btn alt sm noprint",style:{display:"none"},id:"exitfull",onclick:leaveFull},"Close");
   cmp.replaceChildren(modes,tabs,exit,h("div",{class:"printable"},h("div",{class:"pr-head"},(CFG.clinic||"")+" \u2013 "+p.name),view));
   body.append(cmp);
@@ -513,6 +588,8 @@ SCREENS.settings=async()=>{
     pinSet?h("button",{class:"btn alt",onclick:async()=>{const o=prompt("Enter the current PIN to remove it:");if(!(await checkPin(o||"")))return toast("Wrong PIN");await DB.del("kv","pin");toast("PIN removed");render()}},"Remove PIN"):null),
    h("label",{class:"f"},"Lock after the app is in the background for"),lockMin),
   syncCard(),
+  h("div",{class:"card"},h("h3",{},"Smart sorting"),h("div",{class:"muted"},"The app can sort photos into the right spots using a small helper that runs on this device. Your photos are never uploaded. The helper downloads once (about 90 MB)."),
+   h("label",{class:"f"},"Smart sorting"),h("select",{onchange:async e=>{CFG.ai=e.target.value;await saveCfg()}},h("option",{value:"on",selected:CFG.ai!=="off"},"On"),h("option",{value:"off",selected:CFG.ai==="off"},"Off (use shooting order)"))),
   h("div",{class:"card"},h("h3",{},"Backup file"),h("div",{class:"muted"},"A backup file holds all photos. Keep it somewhere private and encrypted."),
    h("div",{class:"row",style:{marginTop:"8px"}},h("button",{class:"btn",onclick:async e=>{e.target.disabled=true;try{await exportBackup()}catch(err){toast("Export failed: "+err.message,5000)}e.target.disabled=false}},"Export backup"),h("button",{class:"btn alt",onclick:()=>imp.click()},"Import backup"),imp)),
   h("div",{class:"card"},h("h3",{},"Try it"),h("div",{class:"muted"},"Adds a fake patient with made-up photos, so you can look around."),h("div",{class:"row",style:{marginTop:"8px"}},h("button",{class:"btn alt",onclick:async e=>{e.target.disabled=true;e.target.textContent="Making\u2026";await makeDemo();toast("Demo patient added");nav("home")}},"Add demo patient"))),
@@ -543,47 +620,94 @@ async function mergeData(patients,visits,photos){
 }
 
 /* ============================ PowerPoint ============================ */
+async function coverData(blob,ar,maxPx=1100){
+ const bm=await blobToBitmap(blob);const a=bm.width/bm.height;let sx=0,sy=0,sw=bm.width,sh=bm.height;
+ if(a>ar){sw=Math.round(bm.height*ar);sx=Math.round((bm.width-sw)/2)}else{sh=Math.round(bm.width/ar);sy=Math.round((bm.height-sh)/2)}
+ const sc=Math.min(1,maxPx/Math.max(sw,sh));const c=document.createElement("canvas");c.width=Math.round(sw*sc);c.height=Math.round(sh*sc);
+ c.getContext("2d").drawImage(bm,sx,sy,sw,sh,0,0,c.width,c.height);
+ return blobToDataURL(await canvasBlob(c,.88))
+}
 async function buildDeck(p,visits){
- const NAVY="1F2A44",GREY="5B6578",BG="F5F7FA",BOX="E6EAF0",LINE="C6CDD9",GOLD="E8B93F",F="Georgia";
- const pptx=new PptxGenJS();pptx.layout="LAYOUT_WIDE";pptx.title=p.name+" before and after";
- const nv=visits.length;const label=v=>fmtMon(v.date);
+ const NAVY="1F2A44",GREY="5B6578",BG="F5F7FA",BOX="E6EAF0",LINE="C6CDD9",GOLD="E8B93F",F="Georgia",W=13.333;
+ const pptx=new PptxGenJS();pptx.layout="LAYOUT_WIDE";pptx.title=p.name+" hair photo progress";
+ const nv=visits.length,first=visits[0],last=visits[nv-1];
+ const lab=v=>fmtMon(v.date);
+ const shadow=()=>({type:"outer",color:"1F2A44",opacity:.2,blur:9,offset:2,angle:90});
+ const R=pptx.ShapeType.rect;
+ const txt=(s,t,o)=>s.addText(t,Object.assign({fontFace:F,color:NAVY,margin:0,valign:"top"},o));
  const logoDim=(L,w)=>({w,h:w*L.h/L.w});
- function header(sl,title){
-  sl.background={color:BG};
-  if(CFG.logoDark){const d=logoDim(CFG.logoDark,2.4);sl.addImage({data:CFG.logoDark.data,x:10.35,y:.38,w:d.w,h:Math.min(d.h,.8)})}
-  else if(CFG.clinic)sl.addText(CFG.clinic,{x:9,y:.4,w:3.75,h:.4,fontFace:F,fontSize:14,color:GREY,align:"right",margin:0});
-  sl.addText(title,{x:.6,y:.35,w:9,h:.6,fontFace:F,fontSize:30,bold:true,color:NAVY,margin:0,valign:"top"})
+ function card(s,x,y,w,h){s.addShape(R,{x,y,w,h,fill:{color:"FFFFFF"},line:{color:"FFFFFF",width:0},shadow:shadow()})}
+ function header(s,title,sub){
+  s.background={color:BG};
+  s.addShape(R,{x:.6,y:.45,w:.07,h:.55,fill:{color:GOLD},line:{color:GOLD,width:0}});
+  txt(s,title,{x:.85,y:.4,w:8.8,h:.65,fontSize:30,bold:true,valign:"middle"});
+  if(sub)txt(s,sub,{x:.85,y:1.02,w:8.8,h:.3,fontSize:14,color:GREY});
+  if(CFG.logoDark){const d=logoDim(CFG.logoDark,2.2);s.addImage({data:CFG.logoDark.data,x:W-.6-d.w,y:.42,w:d.w,h:Math.min(d.h,.7)})}
+  txt(s,[CFG.clinic,p.name].filter(Boolean).join("   \u00B7   "),{x:.6,y:7.05,w:9,h:.3,fontSize:10,color:GREY});
+  s.slideNumber={x:W-1.2,y:7.02,w:.6,h:.3,fontFace:F,fontSize:10,color:GREY,align:"right"}
  }
- // title slide
+ const noPhoto=(s,x,y,w,h)=>{s.addShape(R,{x,y,w,h,fill:{color:BOX},line:{color:BOX,width:0}});txt(s,"No photo",{x,y,w,h,fontSize:13,color:GREY,align:"center",valign:"middle"})};
+
+ /* 1. title */
  let s=pptx.addSlide();s.background={color:NAVY};
- if(CFG.logoLight){const d=logoDim(CFG.logoLight,5);s.addImage({data:CFG.logoLight.data,x:4.17,y:1.4,w:d.w,h:d.h})}
- else if(CFG.clinic)s.addText(CFG.clinic,{x:.6,y:1.8,w:12.1,h:1,fontFace:F,fontSize:32,color:GOLD,align:"center",margin:0});
- s.addText(p.name,{x:.6,y:3.5,w:12.1,h:1.2,fontFace:F,fontSize:54,bold:true,color:"FFFFFF",align:"center",valign:"middle",margin:0});
- // timeline
- s=pptx.addSlide();header(s,"Treatment timeline");
- const span=11.6,step=span/nv,x0=.9;
- s.addShape(pptx.ShapeType.rect,{x:x0,y:3.35,w:span-step+.9,h:.06,fill:{color:LINE},line:{color:LINE,width:0}});
- visits.forEach((v,i)=>{const x=x0+.1+i*step;
-  s.addShape(pptx.ShapeType.ellipse,{x,y:3.2,w:.36,h:.36,fill:{color:NAVY},line:{color:NAVY,width:0}});
-  s.addText(label(v),{x:x-.1,y:2.35,w:step-.2,h:.5,fontFace:F,fontSize:nv<=5?26:20,bold:true,color:NAVY,margin:0,valign:"top"});
-  s.addText(v.date,{x:x-.1,y:2.85,w:step-.2,h:.3,fontFace:F,fontSize:12,color:GREY,margin:0,valign:"top"});
-  s.addShape(pptx.ShapeType.rect,{x:x-.1,y:3.95,w:step-.25,h:1.35,fill:{color:"FFFFFF"},line:{color:"FFFFFF",width:0}});
-  s.addText(v.treatment||"",{x:x+.05,y:4.1,w:step-.55,h:1.1,fontFace:F,fontSize:16,bold:true,color:NAVY,margin:0,valign:"top"})});
- // location slides
+ if(CFG.logoLight){const d=logoDim(CFG.logoLight,4.2);s.addImage({data:CFG.logoLight.data,x:(W-d.w)/2,y:.9,w:d.w,h:d.h})}
+ else if(CFG.clinic)txt(s,CFG.clinic,{x:.6,y:1.1,w:W-1.2,h:.8,fontSize:30,color:GOLD,align:"center"});
+ txt(s,p.name,{x:.6,y:2.85,w:W-1.2,h:1.3,fontSize:50,bold:true,color:"FFFFFF",align:"center",valign:"middle"});
+ s.addShape(R,{x:(W-1.6)/2,y:4.35,w:1.6,h:.05,fill:{color:GOLD},line:{color:GOLD,width:0}});
+ txt(s,"Hair progress photos   \u00B7   "+(nv>1?lab(first)+" \u2013 "+lab(last):lab(first)),{x:.6,y:4.65,w:W-1.2,h:.5,fontSize:20,color:"C6CDD9",align:"center"});
+
  const photos={};for(const v of visits)photos[v.id]=await photosOfVisit(v.id);
- for(const L of LOCS){
-  const row=visits.map(v=>photos[v.id].filter(x=>x.loc===L.k&&x.blob).sort((a,b)=>b.updatedAt-a.updatedAt)[0]||null);
-  if(!row.some(Boolean))continue;
-  s=pptx.addSlide();header(s,L.n);
-  const sq=L.ar===1,gap=.3,cellW=(13.333-1.2-gap*(nv-1))/nv;let boxH=sq?3.6:4.3;if(sq)boxH=Math.min(boxH,cellW);const boxW=cellW,yt=1.7;
-  for(let i=0;i<nv;i++){const x=.6+i*(cellW+gap);const ph=row[i];
-   if(ph){const sc=Math.min(boxW/ph.w,boxH/ph.h);const pw=ph.w*sc,phh=ph.h*sc;
-    s.addImage({data:await blobToDataURL(ph.blob),x:x+(boxW-pw)/2,y:yt+(boxH-phh)/2,w:pw,h:phh})}
-   else s.addShape(pptx.ShapeType.rect,{x,y:yt,w:boxW,h:boxH,fill:{color:BOX},line:{color:BOX,width:0}});
-   s.addText(label(visits[i]),{x,y:yt+boxH+.15,w:boxW,h:.35,fontFace:F,fontSize:nv<=5?18:14,bold:true,color:NAVY,margin:0,valign:"top"});
-   s.addText(visits[i].treatment||"",{x,y:yt+boxH+.52,w:boxW,h:.6,fontFace:F,fontSize:12,color:GREY,margin:0,valign:"top"})}
+ const pick=(v,k)=>photos[v.id].filter(x=>x.loc===k&&x.blob).sort((a,b)=>b.updatedAt-a.updatedAt)[0]||null;
+
+ /* 2. then and now */
+ if(nv>=2){
+  const views=LOCS.slice(0,5).filter(L=>pick(first,L.k)||pick(last,L.k));
+  if(views.length){
+   s=pptx.addSlide();header(s,"Then and now",lab(first)+"  \u2192  "+lab(last));
+   const cols=views.length,left=.6,lw=1.9,pitch=(W-.6-.6-lw)/cols,ph=2.3,pw=ph*.75;
+   const rows=[{v:first,tag:"FIRST VISIT",y:1.75},{v:last,tag:"LATEST",y:1.75+ph+.4}];
+   views.forEach((L,c)=>{txt(s,L.n,{x:left+lw+c*pitch,y:1.38,w:pitch,h:.3,fontSize:13,bold:true,align:"center"})});
+   for(const r of rows){
+    txt(s,r.tag,{x:left,y:r.y+ph/2-.62,w:lw-.2,h:.25,fontSize:10,bold:true,color:"B8892A"});
+    txt(s,lab(r.v),{x:left,y:r.y+ph/2-.35,w:lw-.2,h:.45,fontSize:22,bold:true});
+    txt(s,r.v.treatment||"",{x:left,y:r.y+ph/2+.12,w:lw-.2,h:.7,fontSize:11,color:GREY});
+    for(let c=0;c<cols;c++){const x=left+lw+c*pitch+(pitch-pw)/2;const f=pick(r.v,views[c].k);
+     card(s,x-.05,r.y-.05,pw+.1,ph+.1);
+     if(f)s.addImage({data:await coverData(f.blob,.75,800),x,y:r.y,w:pw,h:ph});else noPhoto(s,x,r.y,pw,ph)}
+   }
+  }
  }
- const name=(p.name.replace(/[<>:"\/\\|?*]/g,"").trim()||"patient")+" before and after.pptx";
+
+ /* 3. timeline */
+ s=pptx.addSlide();header(s,"Treatment timeline");
+ {const L0=.9,span=W-1.8,step=span/nv,cw=Math.min(3.3,step-.25);
+  const cx=i=>L0+(i+.5)*step;
+  s.addShape(R,{x:cx(0),y:3.37,w:Math.max(.01,cx(nv-1)-cx(0)),h:.05,fill:{color:LINE},line:{color:LINE,width:0}});
+  visits.forEach((v,i)=>{const x=cx(i);
+   txt(s,lab(v),{x:x-step/2,y:2.2,w:step,h:.55,fontSize:nv<=5?28:20,bold:true,align:"center"});
+   txt(s,fmtDay(v.date),{x:x-step/2,y:2.78,w:step,h:.3,fontSize:12,color:GREY,align:"center"});
+   s.addShape(pptx.ShapeType.ellipse,{x:x-.17,y:3.22,w:.34,h:.34,fill:{color:i===nv-1?GOLD:NAVY},line:{color:"FFFFFF",width:2.5}});
+   card(s,x-cw/2,3.95,cw,1.3);
+   const changed=i>0&&(visits[i-1].treatment||"")!==(v.treatment||"");
+   if(changed){s.addShape(R,{x:x-cw/2,y:3.95,w:cw,h:.07,fill:{color:GOLD},line:{color:GOLD,width:0}});txt(s,"TREATMENT CHANGED",{x:x-cw/2+.15,y:4.1,w:cw-.3,h:.22,fontSize:9,bold:true,color:"B8892A"})}
+   txt(s,v.treatment||"No treatment noted",{x:x-cw/2+.15,y:changed?4.4:4.2,w:cw-.3,h:.8,fontSize:15,bold:true})})
+ }
+
+ /* 4. one slide per view */
+ for(const L of LOCS){
+  const row=visits.map(v=>pick(v,L.k));if(!row.some(Boolean))continue;
+  s=pptx.addSlide();header(s,L.n,nv>1?lab(first)+"  \u2192  "+lab(last):lab(first));
+  const pad=.12,labH=.85,gap=nv>1?Math.min(.5,(W-1.2-nv*2.2)/(nv-1)):0;
+  const cellW=(W-1.2-gap*(nv-1))/nv;
+  let phH=Math.min(4.45,(cellW-2*pad)/L.ar);let phW=phH*L.ar;if(phW>cellW-2*pad){phW=cellW-2*pad;phH=phW/L.ar}
+  const cW=phW+2*pad,cH=phH+pad+labH,total=nv*cW+(nv-1)*gap,x0=(W-total)/2,y=1.5+(5.4-cH)/2;
+  for(let i=0;i<nv;i++){const x=x0+i*(cW+gap);card(s,x,y,cW,cH);
+   if(row[i])s.addImage({data:await coverData(row[i].blob,L.ar),x:x+pad,y:y+pad,w:phW,h:phH});else noPhoto(s,x+pad,y+pad,phW,phH);
+   txt(s,lab(visits[i]),{x:x+pad,y:y+pad+phH+.1,w:phW,h:.34,fontSize:nv<=4?18:14,bold:true});
+   txt(s,visits[i].treatment||"",{x:x+pad,y:y+pad+phH+.46,w:phW,h:.36,fontSize:11,color:GREY});
+   if(i<nv-1&&gap>=.3)txt(s,"\u203A",{x:x+cW,y:y+pad+phH/2-.3,w:gap,h:.6,fontSize:30,bold:true,color:GOLD,align:"center",valign:"middle"})}
+ }
+ const name=(p.name.replace(/[<>:"\/\\|?*]/g,"").trim()||"patient")+" hair photo progress.pptx";
  const blob=await pptx.write({outputType:"blob"});
  const f=new File([blob],name,{type:"application/vnd.openxmlformats-officedocument.presentationml.presentation"});
  if(navigator.canShare&&navigator.canShare({files:[f]})&&/Android|iPhone|iPad/i.test(navigator.userAgent)){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
@@ -649,7 +773,7 @@ async function getKey(){
 }
 const stable=o=>JSON.stringify(o);
 async function localMeta(pid){
- const patient=await DB.get("patients",pid);const visits=await DB.by("visits","p",pid);const photos=(await DB.by("photos","p",pid)).map(({blob,thumb,needsBlob,...m})=>m);
+ const patient=await DB.get("patients",pid);const visits=await DB.by("visits","p",pid);const photos=(await DB.by("photos","p",pid)).map(({blob,thumb,needsBlob,emb,...m})=>m);
  visits.sort((a,b)=>a.id<b.id?-1:1);photos.sort((a,b)=>a.id<b.id?-1:1);
  return{patient,visits,photos}
 }
